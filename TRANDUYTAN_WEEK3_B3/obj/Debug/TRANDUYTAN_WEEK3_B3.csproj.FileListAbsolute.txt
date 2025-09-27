@@ -1,0 +1,10 @@
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\bin\Debug\TRANDUYTAN_WEEK3_B3.exe.config
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\bin\Debug\TRANDUYTAN_WEEK3_B3.exe
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\bin\Debug\TRANDUYTAN_WEEK3_B3.pdb
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.csproj.AssemblyReference.cache
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.Form1.resources
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.Properties.Resources.resources
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.csproj.GenerateResource.cache
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.exe
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\TRANDUYTAN_WEEK3_B3\obj\Debug\TRANDUYTAN_WEEK3_B3.pdb
